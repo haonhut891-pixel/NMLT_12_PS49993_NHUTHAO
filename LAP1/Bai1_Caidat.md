@@ -1,8 +1,8 @@
 # BÀI 1 - CÀI ĐẶT MÔI TRƯỜNG LẬP TRÌNH
 
 ## Thông tin sinh viên
-- Họ và tên: Nguyễn Trung Kiên
-- MSSV: PS49868
+- Họ và tên: To Nhut Hao
+- MSSV:  ps49993  
 - Môn học: Lập trình C
 
 ## Các công cụ đã cài đặt
